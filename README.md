@@ -8,7 +8,7 @@ All quotes, colors, font paths, badge text, and layout toggles are driven by a s
 
 ## Screenshots
 
-| Watchface | AOB | Random | Random |
+| Watchface | AOD | Random | Random |
 | :--: | :--: | :--: | :--: |
 | <img src="screenshots/1.jpg" alt="Watchface"> | <img src="screenshots/2.jpg" alt="AOD"> | <img src="screenshots/3.jpg" alt="Watchface"> | <img src="screenshots/4.jpg" alt="Watchface"> |
 
