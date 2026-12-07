@@ -1,0 +1,87 @@
+{
+  "badgeText": "DOOMSDAY",
+  "font": "fonts/GoogleSansCode.ttf",
+  "colors": {
+    "background": "#040706",
+    "bezelOuter": "#18241F",
+    "steel": "#8CA39A",
+    "steelDark": "#1E2D26",
+    "accent": "#00FF88",
+    "accentSoft": "#0F3D29",
+    "accentDim": "#3B8F69",
+    "quoteCard": "#0A130F",
+    "cardBorder": "#255940",
+    "quoteText": "#F2FFF9",
+    "authorText": "#6EE7B7",
+    "batteryText": "#E6FFF3",
+    "batteryTrack": "#13231C",
+    "batteryMid": "#F59E0B",
+    "batteryLow": "#FF3B30",
+    "timeDeck": "#09110E",
+    "timeHour": "#FFFFFF",
+    "timeMinute": "#D8F3E6",
+    "timeColon": "#00FF88",
+    "dateText": "#9BB3A8",
+    "aodText": "#6C7D75",
+    "aodAccent": "#19613D"
+  },
+  "layout": {
+    "showBezel": true,
+    "showQuoteCard": true,
+    "showQuoteInAod": false,
+    "quoteTextSize": 23,
+    "quoteLineSpace": 5,
+    "timeFormat": "auto"
+  },
+  "rotation": "daily",
+  "quotes": [
+    {
+      "text": "Hope waits for mercy. Willpower bends fate.",
+      "author": "DOOM"
+    },
+    {
+      "text": "No one is coming to save you. Become the answer.",
+      "author": "DOOM"
+    },
+    {
+      "text": "Beneath every iron mask are scars that taught us to endure.",
+      "author": "DOOM"
+    },
+    {
+      "text": "The world never rewards excuses—only relentless execution.",
+      "author": "DOOM"
+    },
+    {
+      "text": "I have lost much. Still, I do not kneel.",
+      "author": "DOOM"
+    },
+    {
+      "text": "Comfort is a quiet cage. Shatter it yourself.",
+      "author": "DOOM"
+    },
+    {
+      "text": "Heavy is the crown; heavier the silence behind it.",
+      "author": "DOOM"
+    },
+    {
+      "text": "Pain breaks the fragile and forges the rest into steel.",
+      "author": "DOOM"
+    },
+    {
+      "text": "A mind that refuses to yield cannot be conquered.",
+      "author": "DOOM"
+    },
+    {
+      "text": "Those who walk alone learn the true weight of resolve.",
+      "author": "DOOM"
+    },
+    {
+      "text": "Power without discipline is only noise.",
+      "author": "DOOM"
+    },
+    {
+      "text": "Let them doubt in the dark. Build what outlives them all.",
+      "author": "DOOM"
+    }
+  ]
+}
